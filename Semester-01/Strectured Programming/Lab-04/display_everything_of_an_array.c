@@ -1,4 +1,4 @@
-// Write a C program to input 10 integer elements into an array and display all the elements.
+// 1.Write a C program to input 10 integer elements into an array and display all the elements.
 
 #include<stdio.h>
 

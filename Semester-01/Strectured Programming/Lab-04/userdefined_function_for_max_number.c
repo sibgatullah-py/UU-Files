@@ -1,4 +1,4 @@
-// Write a C program that takes two integers from the user and uses a user-defined function findMax() to return and display the larger number.
+// 3.Write a C program that takes two integers from the user and uses a user-defined function findMax() to return and display the larger number.
 
 #include<stdio.h>
 

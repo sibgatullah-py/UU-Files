@@ -1,3 +1,5 @@
+// 7.Write a C program to input N integers into an array. Then, take another integer from the user and determine whether the number exists in the array. If found, display its position.
+
 #include<stdio.h>
 
  int main(){

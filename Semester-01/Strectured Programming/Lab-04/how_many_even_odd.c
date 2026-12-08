@@ -1,5 +1,5 @@
 // CLASS TASK
-// Write a C program to input N integers into an array and count how many numbers are Even and Odd
+// 6.Write a C program to input N integers into an array and count how many numbers are Even and Odd
 
 #include<stdio.h>
 

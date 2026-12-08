@@ -1,4 +1,4 @@
-// Write a C program to input N integers into an array and find the largest and smallest elements.
+// 2.Write a C program to input N integers into an array and find the largest and smallest elements.
 
 #include <stdio.h>
 #define MAX 100

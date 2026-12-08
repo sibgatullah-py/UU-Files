@@ -1,3 +1,5 @@
+// 8.Write a C program that stores N integers in an array and uses separate functions: findMaximum() findMinimum()
+
 #include<stdio.h>
 
 int findMaximum(int arr[],int n){

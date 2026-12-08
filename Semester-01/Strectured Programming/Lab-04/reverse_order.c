@@ -1,5 +1,5 @@
 // CLASS TASKS
-// Write a C program to input N integers and display the elements in reverse order.
+// 5.Write a C program to input N integers and display the elements in reverse order.
 
 #include<stdio.h>
 

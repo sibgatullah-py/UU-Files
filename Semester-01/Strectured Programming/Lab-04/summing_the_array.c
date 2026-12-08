@@ -1,4 +1,4 @@
-// Write a C program that takes N integers into an array and passes the array to a function calculateSum(). The function should return the sum of all elements.
+// 4.Write a C program that takes N integers into an array and passes the array to a function calculateSum(). The function should return the sum of all elements.
 
 #include<stdio.h>
 
