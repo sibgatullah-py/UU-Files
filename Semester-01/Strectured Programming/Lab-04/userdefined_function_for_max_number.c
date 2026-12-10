@@ -2,7 +2,6 @@
 
 #include<stdio.h>
 
-
 int findmax(int a, int b){
 
     int max = 0;
@@ -15,7 +14,6 @@ int findmax(int a, int b){
 
     return max;
 }
-
 
  int main(){
 

@@ -28,7 +28,5 @@
     printf("LARGEST: %d\n",largest);
     printf("Second LARGEST: %d\n",secondLargest);
 
-
-    
     return 0;
  }
